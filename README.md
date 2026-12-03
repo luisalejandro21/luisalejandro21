@@ -1,10 +1,20 @@
- <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:050816,50:312E81,100:0891B2&text=LUIS%20BARRIENTOS&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20TECHNOLOGY%20ENTHUSIAST&descSize=13&descAlignY=58&animation=twinkling" />
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:050816,45:0B1F3A,100:0891B2&text=LUIS%20BARRIENTOS&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20DEVELOPER%20%7C%20TECHNOLOGY&descSize=14&descAlignY=62&animation=twinkling" />
+
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Development;Full+Stack+Development;Industrial+Automation+%26+SCADA;Networks+%26+Infrastructure" />
 
-<br/>
+<br/><br/>
+
+<a href="https://github.com/luisalejandro21">
+<img src="https://img.shields.io/badge/GitHub-luisalejandro21-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
 
 <a href="https://github.com/luisalejandro21">
 <img src="https://img.shields.io/badge/GitHub-luisalejandro21-161B22?style=for-the-badge&logo=github&logoColor=white"/>
