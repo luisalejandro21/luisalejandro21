@@ -126,15 +126,6 @@ Full Stack e-commerce platform focused on clothing sales, product management and
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=luisalejandro21&show_icons=true&hide_border=true&bg_color=090D18&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisalejandro21&layout=compact&hide_border=true&bg_color=090D18&title_color=38BDF8&text_color=C9D1D9"/>
-
-</div>
 
 ---
 
