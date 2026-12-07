@@ -53,28 +53,76 @@ I enjoy learning new technologies and building solutions that combine software a
 </div>
 
 ---
+## 🚀 Featured Projects
 
-## 🚀 Projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 💰 PocketFinanciero
+<h3>💰 PocketFinanciero</h3>
 
-Personal finance management application.
+<p>
+Personal finance management application designed to organize accounts, transactions and financial information.
+</p>
 
-`Python` `Django REST` `React` `PostgreSQL`
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django_REST-092E20?style=flat-square&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
+</p>
 
-<div align="center">
+<p>
+<strong>Features</strong>
+</p>
 
+- Account management
+- Income and expense tracking
+- Financial dashboard
+- Transaction management
+- JWT authentication
+
+<p align="center">
 <a href="https://github.com/luisalejandro21/PocketFinanciero">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=luisalejandro21&repo=PocketFinanciero&theme=tokyonight&hide_border=true&bg_color=090D18&title_color=38BDF8"/>
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-38BDF8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</p>
 
-</div>
+</td>
 
-### 🛍️ Elegansnach
+<td width="50%" valign="top">
 
-Full Stack e-commerce platform with product catalog, inventory management and online payments.
+<h3>🛍️ Elegansnach</h3>
 
-`Python` `Django REST` `React` `PostgreSQL` `Mercado Pago`
+<p>
+Full Stack e-commerce platform focused on clothing sales, product management and online payments.
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django_REST-092E20?style=flat-square&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Mercado_Pago-009EE3?style=flat-square&logo=mercadopago&logoColor=white"/>
+</p>
+
+<p>
+<strong>Features</strong>
+</p>
+
+- Product catalog
+- Inventory management
+- Shopping cart
+- Online payments
+- Backend API
+
+<p align="center">
+<img src="https://img.shields.io/badge/IN_DEVELOPMENT-64748B?style=for-the-badge"/>
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
