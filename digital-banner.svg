@@ -1,0 +1,110 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#071b31"/>
+    </linearGradient>
+
+    <linearGradient id="light" x2="1">
+      <stop stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+
+    <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse">
+      <path d="M35 0H0V35" fill="none" stroke="#38bdf8" stroke-opacity=".09"/>
+    </pattern>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cut">
+      <rect x="0" y="0" width="1200" height="260"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cut)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <rect width="1200" height="260" fill="url(#grid)"/>
+
+    <path d="M0 210 L300 210 L340 190 L850 190 L900 210 L1200 210"
+          fill="none" stroke="#0891b2" stroke-opacity=".25"/>
+
+    <g fill="#38bdf8" opacity=".6">
+      <circle cx="120" cy="55" r="2"/>
+      <circle cx="1050" cy="75" r="2"/>
+      <circle cx="970" cy="205" r="2"/>
+      <circle cx="230" cy="200" r="2"/>
+    </g>
+
+    <g font-family="Arial, Helvetica, sans-serif"
+       font-size="66" font-weight="800"
+       text-anchor="middle" letter-spacing="5">
+
+      <text x="600" y="145" fill="#00e5ff"
+            opacity=".8" filter="url(#glow)"
+            class="cyan">LUIS BARRIENTOS</text>
+
+      <text x="600" y="145" fill="#ff315f"
+            opacity=".7" class="red">LUIS BARRIENTOS</text>
+
+      <text x="600" y="145" fill="url(#light)"
+            class="main">LUIS BARRIENTOS</text>
+    </g>
+
+    <g class="scan">
+      <rect x="0" y="0" width="1200" height="3" fill="#38bdf8" opacity=".35"/>
+    </g>
+
+    <path d="M0 245 H1200" stroke="#0891b2" stroke-opacity=".4"/>
+  </g>
+
+  <style>
+    .main {
+      animation: flicker 5s infinite;
+    }
+
+    .cyan {
+      animation: glitch1 4s infinite;
+    }
+
+    .red {
+      animation: glitch2 4s infinite;
+    }
+
+    .scan {
+      animation: scan 4s linear infinite;
+    }
+
+    @keyframes glitch1 {
+      0%, 88%, 92%, 100% { transform: translate(0,0); opacity:.15; }
+      89% { transform: translate(-5px,2px); opacity:.9; }
+      90% { transform: translate(4px,-2px); opacity:.7; }
+      91% { transform: translate(-2px,0); opacity:.4; }
+    }
+
+    @keyframes glitch2 {
+      0%, 88%, 92%, 100% { transform: translate(0,0); opacity:.1; }
+      89% { transform: translate(5px,-2px); opacity:.9; }
+      90% { transform: translate(-4px,2px); opacity:.7; }
+      91% { transform: translate(2px,0); opacity:.4; }
+    }
+
+    @keyframes flicker {
+      0%, 88%, 91%, 100% { opacity:1; }
+      89% { opacity:.65; }
+      90% { opacity:.9; }
+    }
+
+    @keyframes scan {
+      from { transform: translateY(-5px); }
+      to { transform: translateY(265px); }
+    }
+  </style>
+</svg>
