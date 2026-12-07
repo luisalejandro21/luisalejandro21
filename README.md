@@ -1,28 +1,26 @@
 
+
 <div align="center">
 
-<img
-  width="100%"
-  src="./digital-banner.svg"
-  alt="LUIS BARRIENTOS - Digital Glitch"
-/>
+  <img
+    width="100%"
+    src="./digital-banner.svg"
+    alt="LUIS BARRIENTOS - Digital Glitch"
+  />
+
+  <br/><br/>
+
+  <a href="https://github.com/luisalejandro21">
+    <img
+      src="https://img.shields.io/badge/GitHub-luisalejandro21-161B22?style=for-the-badge&logo=github&logoColor=white"
+      alt="GitHub"
+    />
+  </a>
 
 </div>
 
-<br/><br/>
+---
 
-<a href="https://github.com/luisalejandro21">
-<img src="https://img.shields.io/badge/GitHub-luisalejandro21-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
-
-<a href="https://github.com/luisalejandro21">
-<img src="https://img.shields.io/badge/GitHub-luisalejandro21-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
 
 ---
 
