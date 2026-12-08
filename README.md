@@ -131,16 +131,28 @@ Full Stack e-commerce platform focused on clothing sales, product management and
 
 ## 📫 Contact
 
+
+<!-- =============== CONTACT =============== -->
+
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=400&lines=LET'S+CONNECT_;LET'S+BUILD+TOGETHER_" />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/luis-barrientos-39bba8315/">
+  <img src="https://img.shields.io/badge/LINKEDIN-0B1B2B?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
+</a>
+<a href="mailto:luis3barrientos@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-0B1B2B?style=for-the-badge&logo=gmail&logoColor=38BDF8"/>
+</a>
 <a href="https://github.com/luisalejandro21">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GITHUB-0B1B2B?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+</a>
+<a href="https://www.instagram.com/luis.brrntos/">
+  <img src="https://img.shields.io/badge/INSTAGRAM-0B1B2B?style=for-the-badge&logo=instagram&logoColor=38BDF8"/>
 </a>
 
-<br/><br/>
-
-*Always learning. Always building.*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0891B2,50:312E81,100:050816"/>
-
 </div>
+
+<!-- =============== END CONTACT =============== -->
