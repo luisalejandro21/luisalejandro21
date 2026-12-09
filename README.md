@@ -157,9 +157,6 @@ Python · Django REST · React · PostgreSQL · Mercado Pago
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/BUILDING_THE_FUTURE-050B14?style=for-the-badge&logo=probot&logoColor=38BDF8"/>
-
-<br/><br/>
 
 <sub>Designed & developed by Luis Barrientos · Chile 🇨🇱</sub>
 
