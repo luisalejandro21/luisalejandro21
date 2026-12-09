@@ -123,15 +123,6 @@ Python · Django REST · React · PostgreSQL · Mercado Pago
 
 ---
 
-## `04 / GITHUB ACTIVITY`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=luisalejandro21&show_icons=true&hide_border=true&bg_color=050B14&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&cache_seconds=86400" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisalejandro21&layout=compact&hide_border=true&bg_color=050B14&title_color=38BDF8&text_color=C9D1D9&cache_seconds=86400" />
-
-</div>
 
 ---
 
