@@ -9,7 +9,6 @@
   <h3>SOFTWARE DEVELOPER · FULL STACK · INDUSTRIAL AUTOMATION</h3>
 
   <img src="https://img.shields.io/badge/CHILE-0B1B2B?style=flat-square&logo=googlemaps&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/OPEN_TO_OPPORTUNITIES-0B1B2B?style=flat-square&logo=github&logoColor=38BDF8" />
 
   <br/><br/>
 
