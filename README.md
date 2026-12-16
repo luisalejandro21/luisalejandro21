@@ -12,10 +12,6 @@
 
   <br/><br/>
 
-  <a href="https://github.com/luisalejandro21">
-    <img src="https://img.shields.io/badge/GITHUB-luisalejandro21-0B1B2B?style=for-the-badge&logo=github&logoColor=38BDF8" />
-  </a>
-
 </div>
 
 ---
